@@ -5,7 +5,7 @@ import numpy as np
 from typing import List, Tuple, Dict
 
 class FSSDDataLoader:
-    def __init__(self, recordings_path: str = "/home/samshv/cloudwalk/fsdd_original/recordings"):
+    def __init__(self, recordings_path: str = "fsdd_original/recordings"):
         self.recordings_path = recordings_path
         self.file_info = self._parse_dataset()
     

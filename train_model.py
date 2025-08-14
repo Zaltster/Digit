@@ -41,8 +41,8 @@ def main():
     
     print(f"   Train set: {len(X_train_audio)} samples")
     print(f"   Test set: {len(X_test_audio)} samples")
-    print(f"   Train labels distribution: {np.bincount(y_train)}")
-    print(f"   Test labels distribution: {np.bincount(y_test)}")
+    print(f"   Train labels distribution: {np.bincount(y_train.astype(int))}")
+    print(f"   Test labels distribution: {np.bincount(y_test.astype(int))}")
     
     # Extract MFCC features
     print("\n4. Extracting MFCC features...")
