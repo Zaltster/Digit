@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+myenv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio files (keep only essential ones)
+*.wav
+!test_audio.wav
+
+# Model files (keep trained models)
+# models/*.joblib
+
+# Data exploration files
+analyze_results.py
+examine_data.py
+examine_fsdd_local.py
+explore_dataset.py
+demo_cli.py
+demo_with_test_files.py
+test.py
+
+# Temporary files
+*.tmp
+*.log
+
+.claude/
